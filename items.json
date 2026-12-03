@@ -252,6 +252,42 @@
       "rarity": "uncommon",
       "enabled": true,
       "addedAt": "2026-11-26"
+    },
+    {
+      "id": "item-ball-of-yarn",
+      "name": "Ball of Yarn",
+      "description": "It unrolls itself toward lost things. So far it has found two thimbles, a spoon and one very surprised wizard.",
+      "sprite": "sprites/ball-of-yarn.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "item-leaky-watering-can",
+      "name": "Leaky Watering Can",
+      "description": "Whatever it waters grows a little taller and a little more opinionated. The leak only ever drips on boots.",
+      "sprite": "sprites/leaky-watering-can.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "item-fizzing-potion",
+      "name": "Fizzing Potion",
+      "description": "Nobody remembers what it does. It fizzes politely whenever someone suggests drinking it, then goes very quiet.",
+      "sprite": "sprites/fizzing-potion.png",
+      "rarity": "uncommon",
+      "enabled": true,
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "item-gilded-hand-mirror",
+      "name": "Gilded Hand Mirror",
+      "description": "It shows the room exactly as it is, except whoever holds it, who appears in a crown and looks faintly disappointed.",
+      "sprite": "sprites/gilded-hand-mirror.png",
+      "rarity": "rare",
+      "enabled": true,
+      "addedAt": "2026-12-03"
     }
   ]
 }
