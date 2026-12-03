@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T04:08:08Z",
+  "updatedAt": "2026-12-03T04:08:27Z",
   "facts": [
     {
       "id": "cardiology-0010",
@@ -1235,6 +1235,71 @@
       "url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%8A%A8%E4%BB%AA",
       "source": "Wikipedia",
       "addedAt": "2026-11-26",
+      "disputed": null
+    },
+    {
+      "id": "random-0066",
+      "subject": "random",
+      "lang": "en",
+      "title": "Ahuna Mons",
+      "text": "Ceres has a single mountain of its kind: Ahuna Mons, about 4 km high and 20 km wide. It is thought to be a cryovolcano that pushed up a dome of salty, muddy ice, and a mass anomaly 32–36 km below hints at a mud plume rising from the mantle.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Ahuna_Mons",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": null
+    },
+    {
+      "id": "random-0067",
+      "subject": "random",
+      "lang": "en",
+      "title": "Lost City Hydrothermal Field",
+      "text": "The Lost City vents on the Mid-Atlantic seafloor run on chemistry, not volcanic heat. Seawater reacts with mantle rock (serpentinization), making warm, highly alkaline fluid rich in methane and hydrogen. It builds white carbonate chimneys, one about 60 m tall.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Lost_City_Hydrothermal_Field",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": null
+    },
+    {
+      "id": "random-0068",
+      "subject": "random",
+      "lang": "en",
+      "title": "Sailing stones",
+      "text": "GPS tracking in 2013–14 showed Racetrack Playa's rocks glide on ice only a few millimetres thick, shoved by light wind. Some moved up to 5 m per minute and 224 m in total, in moves lasting up to 16 minutes, with over 60 rocks moving on 20 December 2013.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Sailing_stones",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": null
+    },
+    {
+      "id": "cardiology-0023",
+      "subject": "cardiology",
+      "lang": "en",
+      "title": "Bayliss effect",
+      "text": "Arteries tighten when stretched by higher pressure, a response William Bayliss described in 1902. It starts in the smooth muscle itself, through stretch-activated ion channels and calcium entry, with no nerve signal, and helps keep kidney filtration steady.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Bayliss_effect",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": null
+    },
+    {
+      "id": "medicine-0023",
+      "subject": "medicine",
+      "lang": "en",
+      "title": "Harold Ridley intraocular lens",
+      "text": "Harold Ridley noticed that acrylic fragments from shattered RAF cockpit canopies stayed in pilots' eyes without causing the inflammation glass did. He used this to make the first intraocular lens, implanted in 1949; it left the first patient with about −21 dioptres of error.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Harold_Ridley_(ophthalmologist)",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
       "disputed": null
     }
   ],

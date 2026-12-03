@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T04:08:08Z",
+  "updatedAt": "2026-12-03T04:08:27Z",
   "facts": [
     {
       "id": "wz-random-0001",
@@ -599,6 +599,32 @@
       "source": "Wikipedia",
       "addedAt": "2026-11-26",
       "disputed": false
+    },
+    {
+      "id": "wz-random-0020",
+      "subject": "random",
+      "lang": "en",
+      "title": "Toledo War",
+      "text": "In 1835, Ohio and Michigan mobilized militias over a strip of land that included Toledo. The only blood spilled was a deputy stabbed with a penknife, and Michigan's 24-year-old 'Boy Governor' was removed by Andrew Jackson. The border was finally settled in court in 1973.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Toledo_War",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": false
+    },
+    {
+      "id": "wz-spanish-0007",
+      "subject": "spanish",
+      "lang": "es",
+      "title": "Guerra del Fútbol",
+      "text": "En julio de 1969, El Salvador y Honduras pelearon la «Guerra de las Cien Horas». El nombre viene de unos partidos de clasificación al Mundial, pero las causas eran problemas de tierras y migrantes. Las cifras de muertos varían mucho según la fuente.",
+      "translation": "In July 1969, El Salvador and Honduras fought the 'Hundred Hours War'. The name comes from World Cup qualifying matches, but the causes were land and migrant tensions. Death tolls vary widely by source.",
+      "reading": null,
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_F%C3%BAtbol",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-02",
+      "disputed": true
     }
   ],
   "initialized": true
