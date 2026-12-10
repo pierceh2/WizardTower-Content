@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T04:08:27Z",
+  "updatedAt": "2026-12-10T04:30:00Z",
   "facts": [
     {
       "id": "wz-random-0001",
@@ -625,6 +625,89 @@
       "source": "Wikipedia",
       "addedAt": "2026-12-02",
       "disputed": true
+    },
+    {
+      "id": "wz-random-0021",
+      "subject": "random",
+      "lang": "en",
+      "title": "Caga Tió",
+      "text": "In Catalonia, children feed a small hollow log with a blanket and scraps from December 8. On Christmas they beat it with sticks while singing \"Caga, tió!\", and it \"defecates\" candies and nuts that are hidden under the blanket. Larger gifts come from the Three Kings.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": false,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "wz-random-0022",
+      "subject": "random",
+      "lang": "en",
+      "title": "Gävle Goat",
+      "text": "Sweden's giant straw Gävle Goat was first burned on New Year's Eve 1966, weeks after it was built, and its insurer paid out. Of 60 goats so far, 43 were destroyed or damaged, 30 by fire. In 2023 jackdaws pecked one apart because its straw had many seeds.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/G%C3%A4vle_goat",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": false,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "wz-random-0023",
+      "subject": "random",
+      "lang": "en",
+      "title": "Yule Cat",
+      "text": "In Icelandic folklore, a huge Yule Cat prowls at Christmas and eats people who have not received new clothes. The tale first appears in print in 1862. It reportedly pushed farm workers to finish processing the autumn wool before Christmas.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Yule_Cat",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": true,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "wz-random-0024",
+      "subject": "random",
+      "lang": "en",
+      "title": "War of Jenkins' Ear",
+      "text": "Britain and Spain's war from 1739 is named for the ear that Robert Jenkins, a British captain, said Spanish coast guards cut off in 1731. At the 1741 siege of Cartagena, disease killed more attackers than combat did. The war merged into the War of the Austrian Succession.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": true
+    },
+    {
+      "id": "wz-spanish-0008",
+      "subject": "spanish",
+      "lang": "es",
+      "title": "Accidente de Palomares",
+      "text": "El 17 de enero de 1966, un B-52 y un avión cisterna chocaron sobre Palomares, España, y cayeron cuatro bombas termonucleares. Una cayó al mar y tardó 80 días en aparecer. El minisubmarino Alvin la halló a unos 869 metros, con ayuda de un pescador local.",
+      "translation": "On 17 January 1966, a B-52 and a tanker plane collided over Palomares, Spain, and four thermonuclear bombs fell. One fell into the sea and took 80 days to find. The Alvin minisub found it at about 869 metres, with help from a local fisherman.",
+      "reading": null,
+      "url": "https://es.wikipedia.org/wiki/Accidente_de_Palomares",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": false
     }
   ],
   "initialized": true

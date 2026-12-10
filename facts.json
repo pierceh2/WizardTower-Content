@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T04:08:27Z",
+  "updatedAt": "2026-12-10T04:30:00Z",
   "facts": [
     {
       "id": "cardiology-0010",
@@ -1300,6 +1300,204 @@
       "url": "https://en.wikipedia.org/wiki/Harold_Ridley_(ophthalmologist)",
       "source": "Wikipedia",
       "addedAt": "2026-12-02",
+      "disputed": null
+    },
+    {
+      "id": "random-0069",
+      "subject": "random",
+      "lang": "en",
+      "title": "Giant Lantern Festival",
+      "text": "In San Fernando, Pampanga, barangays compete every December with huge star lanterns called parols. Early ones were only about two feet across. Electric lights arrived in 1931, and today a giant lantern uses roughly 3,500 to 5,000 bulbs, with a 10,000-bulb cap set in 2017.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Giant_Lantern_Festival",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0070",
+      "subject": "random",
+      "lang": "en",
+      "title": "NORAD Tracks Santa origin",
+      "text": "The tradition began in 1955, when a Sears ad in a Colorado Springs paper misprinted a Santa hotline number by one digit. It rang at the Continental Air Defense Command, where Colonel Harry Shoup answered and played along. Detailed accounts say only one child misdialed that night.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0071",
+      "subject": "random",
+      "lang": "en",
+      "title": "Christmas Bird Count",
+      "text": "Ornithologist Frank Chapman proposed the first Christmas Bird Count in 1900 to replace the Christmas \"side hunts\", in which people competed to shoot the most birds. That first count had 27 observers at 25 sites and recorded about 18,500 birds of 90 species.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Christmas_Bird_Count",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0072",
+      "subject": "random",
+      "lang": "en",
+      "title": "Operation Christmas Drop",
+      "text": "Operation Christmas Drop began when a US weather-reconnaissance crew based on Guam saw islanders waving on Kapingamarangi. They packed items into a parachuted container and dropped it. Today about 40 tons of supplies are dropped each year on remote Micronesian islands.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Operation_Christmas_Drop",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0073",
+      "subject": "random",
+      "lang": "en",
+      "title": "Wren Day",
+      "text": "On St Stephen's Day in Ireland and the Isle of Man, \"wrenboys\" once hunted a wren and carried it from house to house on a holly-decked pole, collecting money. The wren was buried that evening, sometimes in a tiny coffin. Groups now use a fake bird and give the money to charity.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Wren_Day",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0074",
+      "subject": "random",
+      "lang": "es",
+      "title": "El Gordo, el Sorteo de Navidad",
+      "text": "El Sorteo de Navidad de España empezó en Cádiz el 18 de diciembre de 1812. Los niños de San Ildefonso cantan los números y los premios. Hasta 1983 solo participaban niños; desde 1984 también hay niñas. Los números usan 100 000 bolas de madera de boj.",
+      "translation": "Spain's Christmas Lottery began in Cádiz on 18 December 1812. The children of San Ildefonso sing the numbers and prizes. Until 1983 only boys took part; since 1984 girls do too. The numbers use 100,000 boxwood balls.",
+      "reading": null,
+      "url": "https://es.wikipedia.org/wiki/Sorteo_de_Navidad",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0075",
+      "subject": "random",
+      "lang": "zh",
+      "title": "平安夜送苹果",
+      "text": "在中国大陆，平安夜有送苹果的习惯。苹果叫“平安果”，因为“苹”和“平安”的“平”读音一样。包装漂亮的苹果卖得更贵。",
+      "translation": "In mainland China, people give apples on Christmas Eve. They are called 'peace apples' because 苹 sounds like the 平 in 平安. Prettily wrapped apples sell for more.",
+      "reading": "Píng’ān yè sòng píngguǒ",
+      "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%AE%89%E5%A4%9C",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "christmas"
+      ]
+    },
+    {
+      "id": "random-0076",
+      "subject": "random",
+      "lang": "en",
+      "title": "Telharmonium",
+      "text": "Thaddeus Cahill's Telharmonium (1906) weighed almost 200 tons and needed 145 generators and about 671 kW. It sent music straight into telephone lines, where a horn on a handset acted as a speaker. Crosstalk interrupted ordinary calls, and Bell refused it line access.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Telharmonium",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null
+    },
+    {
+      "id": "random-0077",
+      "subject": "random",
+      "lang": "en",
+      "title": "Project Chariot",
+      "text": "In 1958 the US Atomic Energy Commission planned to dig a harbor at Cape Thompson, Alaska, using thermonuclear devices totaling about 2.4 megatons. Fallout studies and local opposition stalled it. Radioactive material from a 1962 test was later found buried there and removed in 1993.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Project_Chariot",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null
+    },
+    {
+      "id": "random-0078",
+      "subject": "random",
+      "lang": "en",
+      "title": "Zone rouge",
+      "text": "After World War I, France sealed off more than 1,200 square kilometres around Verdun and other battlefields as the zone rouge. At the Place à Gaz site, soil arsenic reaches up to 18% from burned chemical shells. Officials estimate 300 to 700 more years to clear the munitions.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Zone_rouge",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null
+    },
+    {
+      "id": "cardiology-0024",
+      "subject": "cardiology",
+      "lang": "en",
+      "title": "Rehn's first heart suture",
+      "text": "In September 1896, Ludwig Rehn operated on a gardener with a stab wound to the heart. He opened the chest and closed the wound with silk, and the bleeding stopped by the third stitch. Before that, heart wounds were seen as fatal; by 1907 Rehn had collected 124 such cases with 60% mortality.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Ludwig_Rehn",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
+      "disputed": null
+    },
+    {
+      "id": "medicine-0024",
+      "subject": "medicine",
+      "lang": "en",
+      "title": "Bioglass 45S5",
+      "text": "Larry Hench conceived Bioglass in 1967 after hearing that the body rejected metal and plastic implants in Vietnam amputees. The glass (about 45% silica) forms a silica gel layer, then a hydroxycarbonate apatite layer that bonds to bone. Its first clinical use was replacing middle-ear ossicles.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Bioglass_45S5",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-09",
       "disputed": null
     }
   ],
