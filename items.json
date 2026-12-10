@@ -288,6 +288,42 @@
       "rarity": "rare",
       "enabled": true,
       "addedAt": "2026-12-03"
+    },
+    {
+      "id": "item-brass-thimble",
+      "name": "Brass Thimble",
+      "description": "Once worn by a tailor who stitched shadows back onto their owners. It still pricks anyone who tries to borrow it.",
+      "sprite": "sprites/brass-thimble.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "item-iron-padlock",
+      "name": "Iron Padlock",
+      "description": "Locked tight, and no key has ever been found. Knock twice and it sometimes springs open, just to prove it could.",
+      "sprite": "sprites/iron-padlock.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "item-clay-flowerpot",
+      "name": "Clay Flowerpot",
+      "description": "Cracked down one side and home to a single stubborn daisy that turns to face whoever last said something kind.",
+      "sprite": "sprites/clay-flowerpot.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "item-rune-die",
+      "name": "Rune Die",
+      "description": "Every face bears the same glowing rune, yet it never lands the same way twice. The tower's card players refuse to sit near it.",
+      "sprite": "sprites/rune-die.png",
+      "rarity": "uncommon",
+      "enabled": true,
+      "addedAt": "2026-12-10"
     }
   ]
 }
