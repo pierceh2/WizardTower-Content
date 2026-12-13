@@ -324,6 +324,24 @@
       "rarity": "uncommon",
       "enabled": true,
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "item-sunforged-crown",
+      "name": "Sunforged Crown",
+      "description": "Hammered from a sliver of noon and set with three unblinking gems. Every candle in the room leans toward whoever wears it.",
+      "sprite": "sprites/sunforged-crown.png",
+      "rarity": "epic",
+      "enabled": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "item-clockwork-orrery",
+      "name": "Clockwork Orrery",
+      "description": "A brass model of a sky no astronomer has charted. Its tiny sun gives off real heat, and one planet is always slightly late.",
+      "sprite": "sprites/clockwork-orrery.png",
+      "rarity": "epic",
+      "enabled": true,
+      "addedAt": "2026-12-13"
     }
   ]
 }
