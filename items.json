@@ -342,6 +342,51 @@
       "rarity": "epic",
       "enabled": true,
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "item-wicker-basket",
+      "name": "Wicker Basket",
+      "description": "Packed for a picnic that never happened. Whatever you put inside is always a little heavier when you take it out.",
+      "sprite": "sprites/wicker-basket.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "item-three-legged-stool",
+      "name": "Three-Legged Stool",
+      "description": "It wobbles only when someone sits on it to tell a fib. The apprentices have learned to stand.",
+      "sprite": "sprites/three-legged-stool.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "item-wonky-broom",
+      "name": "Wonky Broom",
+      "description": "Too crooked to fly and too proud to sweep. At night it drifts an inch off the floor and pretends it never did.",
+      "sprite": "sprites/wonky-broom.png",
+      "rarity": "common",
+      "enabled": true,
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "item-brass-telescope",
+      "name": "Brass Telescope",
+      "description": "Point it at any star and it shows that star looking back. A few of them wave, which is rather unsettling.",
+      "sprite": "sprites/brass-telescope.png",
+      "rarity": "uncommon",
+      "enabled": true,
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "item-snow-globe",
+      "name": "Snow Globe",
+      "description": "Inside, a tiny tower is snowed in forever. Its window light switches on at dusk, and once, someone waved from it.",
+      "sprite": "sprites/snow-globe.png",
+      "rarity": "rare",
+      "enabled": true,
+      "addedAt": "2026-12-17"
     }
   ]
 }
