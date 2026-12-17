@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T04:30:00Z",
+  "updatedAt": "2026-12-17T04:08:51Z",
   "facts": [
     {
       "id": "cardiology-0010",
@@ -1498,6 +1498,204 @@
       "url": "https://en.wikipedia.org/wiki/Bioglass_45S5",
       "source": "Wikipedia",
       "addedAt": "2026-12-09",
+      "disputed": null
+    },
+    {
+      "id": "random-0079",
+      "subject": "random",
+      "lang": "en",
+      "title": "Vasilopita",
+      "text": "On Greek New Year's Eve, a cake with a coin baked inside is cut at midnight, starting with the sign of the cross on top. Slices go out by age, eldest first, with extra ones set aside for St. Basil, the poor or the household. One 1927 folklore paper doubted the Basil link and tied it to Saturnalia.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Vasilopita",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0080",
+      "subject": "random",
+      "lang": "en",
+      "title": "Times Square Ball: the 1907 original",
+      "text": "The first New Year's Eve ball in 1907 was iron and wood, 5 feet wide, about 700 pounds, and lit by 100 bulbs. A newspaper electrician proposed it after seeing a time ball on a Western Union building. Today's ball is 12.5 feet wide, with 5,280 Waterford crystal panels.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Times_Square_Ball",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0081",
+      "subject": "random",
+      "lang": "en",
+      "title": "Joya no Kane",
+      "text": "Japanese temples ring a bell 108 times on New Year's Eve. Some ring 107 strokes in the old year and save the 108th for midnight. The number has several explanations, including 108 worldly desires, or 12 months plus 24 solar terms plus 72 microseasons.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Joya_no_Kane",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0082",
+      "subject": "random",
+      "lang": "en",
+      "title": "Mummers Parade",
+      "text": "Philadelphia's New Year's Day Mummers Parade first ran officially in 1901 and blends Swedish, Finnish, Irish, English and German customs. It has been canceled only three times: 1919, 1934 and 2021. Prize money once reached $395,000, but cash awards ended by 2010.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Mummers_Parade",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0083",
+      "subject": "random",
+      "lang": "en",
+      "title": "Molybdomancy (Bleigießen)",
+      "text": "In Germany, Austria and Switzerland, people melt lead on New Year's Eve, drop it into water and read the shape of the solid blob, sometimes via its candlelit shadow. A ship hints at travel, a key at career. A 2018 EU restriction on lead products has pushed kits toward tin.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Molybdomancy",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0084",
+      "subject": "random",
+      "lang": "en",
+      "title": "Hogmanay and the Christmas gap",
+      "text": "For nearly 400 years the Church of Scotland discouraged Christmas, which was not a public holiday there until 1958. Hogmanay became the main midwinter celebration instead. Edinburgh's 1996-97 party was recorded by Guinness as the largest New Year's party, with about 400,000 people.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Hogmanay",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "spanish-0024",
+      "subject": "spanish",
+      "lang": "es",
+      "title": "Doce uvas",
+      "text": "Comer doce uvas, una con cada campanada de medianoche, está documentado en España desde al menos 1895. Un antecedente fue en 1882, cuando algunos madrileños se burlaron de la costumbre burguesa de tomar uvas y champán yendo a la Puerta del Sol. Los viticultores de Alicante la popularizaron en 1909, según una teoría.",
+      "translation": "Eating twelve grapes, one with each midnight chime, is documented in Spain from at least 1895. A precedent came in 1882, when some Madrileños mocked the bourgeois custom of grapes and champagne by going to the Puerta del Sol. Alicante grape growers popularized it in 1909, according to one theory.",
+      "reading": null,
+      "url": "https://es.wikipedia.org/wiki/Doce_uvas",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "random-0085",
+      "subject": "random",
+      "lang": "en",
+      "title": "Zugunruhe",
+      "text": "Zugunruhe is the restless nighttime activity of caged migratory birds when their migration season arrives. A 1977 study found that the number of nights a bird shows it tracks how far its species migrates, suggesting the schedule is inherited. Even a non-migratory equatorial bird showed a weak form in 2006.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Zugunruhe",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null
+    },
+    {
+      "id": "random-0086",
+      "subject": "random",
+      "lang": "en",
+      "title": "Cryoseism",
+      "text": "A frost quake is a sudden crack in water-saturated frozen ground. It usually follows a fast fall from near freezing to about -18 C (0 F) over 16 to 48 hours, often in the hours before dawn. Thin snow cover under 15 cm makes it likelier, since it does not insulate the ground. Intensity can reach VI on the Mercalli scale.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Cryoseism",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null
+    },
+    {
+      "id": "random-0087",
+      "subject": "random",
+      "lang": "en",
+      "title": "Pythagorean cup",
+      "text": "A Pythagorean cup looks like an ordinary cup, but a hidden siphon drains it completely if you fill it past a mark. The link to Pythagoras is only a recent folk tradition. Hero of Alexandria described a similar vessel in the 1st century CE, and the oldest surviving example is a Roman silver cup from the late 4th century.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_cup",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null
+    },
+    {
+      "id": "spanish-0025",
+      "subject": "spanish",
+      "lang": "es",
+      "title": "Laguna de Guatavita",
+      "text": "La laguna de Guatavita es una depresión casi circular de 350 a 430 metros de diámetro. Según la leyenda, el nuevo zipa muisca iba en una balsa cubierto de polvo de oro, y el pueblo tiraba oro al agua. Hubo varios intentos de drenarla, desde Antonio de Sepúlveda hasta los coroneles Hamilton y Campbell en 1832.",
+      "translation": "The Guatavita lagoon is a nearly circular depression 350 to 430 metres across. According to legend, the new Muisca zipa went out on a raft covered in gold dust, and the people threw gold into the water. There were several attempts to drain it, from Antonio de Sepúlveda to Colonels Hamilton and Campbell in 1832.",
+      "reading": null,
+      "url": "https://es.wikipedia.org/wiki/Laguna_de_Guatavita",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": null
+    },
+    {
+      "id": "mandarin-0024",
+      "subject": "mandarin",
+      "lang": "zh",
+      "title": "应县木塔",
+      "text": "山西的应县木塔据记载建于1056年，是一座木头塔，高约67米。1926年军阀混战时，它被两百多发炮弹击中，但没有倒。",
+      "translation": "Shanxi's Yingxian Wooden Pagoda was reportedly built in 1056 and is a wooden tower about 67 metres high. During the warlord wars of 1926 it was hit by over two hundred shells, but did not fall.",
+      "reading": "Shānxī de Yìngxiàn Mùtǎ jù jìzǎi jiànyú 1056 nián, shì yí zuò mùtou tǎ, gāo yuē 67 mǐ. 1926 nián jūnfá hùnzhàn shí, tā bèi liǎng bǎi duō fā pàodàn jīzhòng, dàn méiyǒu dǎo.",
+      "url": "https://zh.wikipedia.org/wiki/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
       "disputed": null
     }
   ],

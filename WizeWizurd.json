@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T04:30:00Z",
+  "updatedAt": "2026-12-17T04:08:51Z",
   "facts": [
     {
       "id": "wz-random-0001",
@@ -707,6 +707,89 @@
       "url": "https://es.wikipedia.org/wiki/Accidente_de_Palomares",
       "source": "Wikipedia",
       "addedAt": "2026-12-09",
+      "disputed": false
+    },
+    {
+      "id": "wz-random-0025",
+      "subject": "random",
+      "lang": "en",
+      "title": "Dinner for One",
+      "text": "A short 1963 English-language comedy sketch has become a German New Year's Eve fixture, airing in a fixed slot since 1972. By 1995 it was the most frequently repeated TV programme in Germany. Denmark's DR has shown it every 31 December since 1980, missing only 1985.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Dinner_for_One",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": false,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "wz-random-0026",
+      "subject": "random",
+      "lang": "en",
+      "title": "Old Style and New Style dates",
+      "text": "For centuries the English legal year began on 25 March, not 1 January. Scotland moved New Year's Day to 1 January in 1600, but England and its colonies waited until 1752. So Charles I's execution was recorded in Parliament as 30 January 1648, though we now say 1649.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Old_Style_and_New_Style_dates",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": false,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "wz-random-0027",
+      "subject": "random",
+      "lang": "en",
+      "title": "Rose Parade",
+      "text": "Pasadena's Rose Parade moves to January 2 whenever New Year's Day falls on a Sunday. Organizers adopted that rule in 1893 so the parade would not spook horses tied up outside Sunday church services. Floats must be covered entirely in natural materials, with no artificial colouring.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Rose_Parade",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": false,
+      "tags": [
+        "Holiday"
+      ],
+      "holidayIds": [
+        "new_year"
+      ]
+    },
+    {
+      "id": "wz-random-0028",
+      "subject": "random",
+      "lang": "en",
+      "title": "War of the Stray Dog",
+      "text": "In October 1925, a border clash between Greece and Bulgaria began, by one account, when a Greek soldier chased his dog across the frontier and was shot. Greek troops then occupied Petrich. The League of Nations ordered a ceasefire and £45,000 in compensation. The cause is disputed, as Greek sources blame an attack on an outpost.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Stray_Dog",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
+      "disputed": true
+    },
+    {
+      "id": "wz-cardiology-0008",
+      "subject": "cardiology",
+      "lang": "en",
+      "title": "Arne Larsson (first pacemaker patient)",
+      "text": "Arne Larsson received the world's first implanted pacemakers in 1958, from surgeon Åke Senning, and went through twenty-six devices over his life. He lived another 43 years and died in 2001 at 86, of melanoma rather than heart disease.",
+      "translation": null,
+      "reading": null,
+      "url": "https://en.wikipedia.org/wiki/Arne_Larsson_(patient)",
+      "source": "Wikipedia",
+      "addedAt": "2026-12-16",
       "disputed": false
     }
   ],
